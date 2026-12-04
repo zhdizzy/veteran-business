@@ -7,20 +7,20 @@
 export const DATA_STAMP = 'September 23, 2026';
 export const FY = 2025; // last complete federal fiscal year in the spend snapshot
 
-/* ─── VA disability compensation, monthly, effective 12/1/2025 (2.8% COLA) ──
+/* ─── VA disability compensation, monthly, effective 12/1/2026 (3.6% COLA) ──
    Same table as tbv-tools/100-pt/data/benefits-data.js. Source: va.gov/disability/compensation-rates/veteran-rates/ */
 export const COMP_RATES = {
   0:   { veteran: 0,       withSpouse: 0,       with1Child: 0,       withSpouseAnd1Child: 0,       addlChild: 0 },
-  10:  { veteran: 180.42,  withSpouse: 180.42,  with1Child: 180.42,  withSpouseAnd1Child: 180.42,  addlChild: 0 },
-  20:  { veteran: 356.66,  withSpouse: 356.66,  with1Child: 356.66,  withSpouseAnd1Child: 356.66,  addlChild: 0 },
-  30:  { veteran: 552.47,  withSpouse: 617.47,  with1Child: 596.47,  withSpouseAnd1Child: 666.47,  addlChild: 32 },
-  40:  { veteran: 795.84,  withSpouse: 882.84,  with1Child: 853.84,  withSpouseAnd1Child: 947.84,  addlChild: 43 },
-  50:  { veteran: 1132.90, withSpouse: 1241.90, with1Child: 1205.90, withSpouseAnd1Child: 1322.90, addlChild: 54 },
-  60:  { veteran: 1435.02, withSpouse: 1566.02, with1Child: 1523.02, withSpouseAnd1Child: 1663.02, addlChild: 65 },
-  70:  { veteran: 1808.45, withSpouse: 1961.45, with1Child: 1910.45, withSpouseAnd1Child: 2074.45, addlChild: 76 },
-  80:  { veteran: 2102.15, withSpouse: 2277.15, with1Child: 2219.15, withSpouseAnd1Child: 2406.15, addlChild: 87 },
-  90:  { veteran: 2362.30, withSpouse: 2559.30, with1Child: 2494.30, withSpouseAnd1Child: 2704.30, addlChild: 98 },
-  100: { veteran: 3938.58, withSpouse: 4158.17, with1Child: 4085.43, withSpouseAnd1Child: 4318.99, addlChild: 109.11 },
+  10:  { veteran: 186.92,  withSpouse: 186.92,  with1Child: 186.92,  withSpouseAnd1Child: 186.92,  addlChild: 0 },
+  20:  { veteran: 369.50,  withSpouse: 369.50,  with1Child: 369.50,  withSpouseAnd1Child: 369.50,  addlChild: 0 },
+  30:  { veteran: 572.36,  withSpouse: 640.36,  with1Child: 617.36,  withSpouseAnd1Child: 690.36,  addlChild: 33 },
+  40:  { veteran: 824.49,  withSpouse: 915.49,  with1Child: 884.49,  withSpouseAnd1Child: 981.49,  addlChild: 45 },
+  50:  { veteran: 1173.68, withSpouse: 1286.68, with1Child: 1249.68, withSpouseAnd1Child: 1370.68, addlChild: 56 },
+  60:  { veteran: 1486.68, withSpouse: 1622.68, with1Child: 1577.68, withSpouseAnd1Child: 1722.68, addlChild: 67 },
+  70:  { veteran: 1873.55, withSpouse: 2032.55, with1Child: 1979.55, withSpouseAnd1Child: 2148.55, addlChild: 79 },
+  80:  { veteran: 2177.83, withSpouse: 2359.83, with1Child: 2298.83, withSpouseAnd1Child: 2492.83, addlChild: 90 },
+  90:  { veteran: 2447.34, withSpouse: 2651.34, with1Child: 2583.34, withSpouseAnd1Child: 2801.34, addlChild: 101 },
+  100: { veteran: 4080.37, withSpouse: 4307.87, with1Child: 4232.51, withSpouseAnd1Child: 4474.47, addlChild: 113.04 },
 };
 export function monthlyComp(rating, spouse, children) {
   const r = COMP_RATES[rating]; if (!r) return 0;
